@@ -13,6 +13,12 @@
   <sub><em>(Z取自安卓的卓，你可以简单的将它记忆为卓卓空间)</em></sub> <br>
 </p>
 
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.zzspace.app.gp">
+    <img src="./assets/downloads/google-play-zh-CN.png" width="181" height="70" alt="在 Google Play 下载 ZZSpace">
+  </a>
+</p>
+
 ## ZZSpace 实机体验
 
 选好空间，点「启动 Android」，就能进入这个空间的 Android 17 桌面。
@@ -80,7 +86,7 @@ Android 17 系统随 ZZSpace 一起安装。按引导完成首次设置，启动
 
 ## 三步开始使用
 
-1. 在 Android 设备上安装 ZZSpace。
+1. 在 Android 设备上[通过 Google Play 安装 ZZSpace](https://play.google.com/store/apps/details?id=com.zzspace.app.gp)。
 2. 打开 ZZSpace，按[首次使用说明](#first-time-setup)完成设置。
 3. 新建虚拟机，点「启动 Android」进入桌面。
 

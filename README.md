@@ -12,6 +12,12 @@
   Run apps in a separate space, use app clones for different accounts, and share files with your device.
 </p>
 
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.zzspace.app.gp">
+    <img src="./assets/downloads/google-play-en.png" width="207" height="80" alt="Get ZZSpace on Google Play">
+  </a>
+</p>
+
 ## ZZSpace in action
 
 Choose a space and tap **Start Android** to open its Android 17 home screen.
@@ -79,7 +85,7 @@ Android 17 comes with ZZSpace. Follow the initial setup guide, then start a spac
 
 ## Get started in three steps
 
-1. Install ZZSpace on your Android device.
+1. [Install ZZSpace from Google Play](https://play.google.com/store/apps/details?id=com.zzspace.app.gp) on your Android device.
 2. Open ZZSpace and follow the [first-time setup guide](#first-time-setup).
 3. Create a VM and tap **Start Android** to open its desktop.
 

@@ -133,5 +133,6 @@ Run the environment check and follow any prompts, then check that Android allows
 
 <p align="left">
   Email: <code>corespaceteam@gmail.com</code><br>
-  WeChat ID: <code>corespaceteam</code>
+  WeChat ID: <code>corespaceteam</code><br>
+  QQ群:1134302858  回答:zzspace
 </p>
